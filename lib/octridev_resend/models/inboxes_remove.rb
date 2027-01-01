@@ -59,8 +59,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = %i[object id deleted].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -95,8 +94,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = %i[object id deleted].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The object type.
@@ -131,8 +129,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = %i[object id deleted].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The object type.

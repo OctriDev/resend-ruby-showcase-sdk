@@ -6,6 +6,7 @@
 module OctridevResend
   class SearchInboxThreadsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',

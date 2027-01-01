@@ -75,6 +75,7 @@ module OctridevResend
 
   class InboxAgent
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       instructions: 'instructions',
@@ -135,9 +136,9 @@ module OctridevResend
     MARK_AS_SPAM = 'mark_as_spam'
     ARCHIVE_THREAD = 'archive_thread'
     DELETE_THREAD = 'delete_thread'
-    VALUES = [
-      'draft_reply', 'forward_thread', 'add_labels', 'assign_thread', 'mark_as_spam', 'archive_thread',
-      'delete_thread'
+    VALUES = %w[
+      draft_reply forward_thread add_labels assign_thread mark_as_spam archive_thread
+      delete_thread
     ].freeze
     def self.from_value(value)
       value
@@ -149,8 +150,8 @@ module OctridevResend
     CONCISE_CASUAL = 'concise_casual'
     EXPANDED_PROFESSIONAL = 'expanded_professional'
     EXPANDED_CASUAL = 'expanded_casual'
-    VALUES = [
-      'concise_professional', 'concise_casual', 'expanded_professional', 'expanded_casual'
+    VALUES = %w[
+      concise_professional concise_casual expanded_professional expanded_casual
     ].freeze
     def self.from_value(value)
       value
@@ -247,7 +248,7 @@ module OctridevResend
   module InboxDraftType
     STANDALONE = 'standalone'
     REPLY = 'reply'
-    VALUES = ['standalone', 'reply'].freeze
+    VALUES = %w[standalone reply].freeze
     def self.from_value(value)
       value
     end
@@ -262,8 +263,7 @@ module OctridevResend
       size: 'size'
     }.freeze
     REQUIRED_FIELDS = %i[id filename content_type size].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the attachment.
@@ -303,8 +303,7 @@ module OctridevResend
       content_type: 'content_type'
     }.freeze
     REQUIRED_FIELDS = %i[content filename content_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The content of the file, encoded in base64. It cannot be
@@ -409,7 +408,7 @@ module OctridevResend
   module InboxDraftListItemType
     STANDALONE = 'standalone'
     REPLY = 'reply'
-    VALUES = ['standalone', 'reply'].freeze
+    VALUES = %w[standalone reply].freeze
     def self.from_value(value)
       value
     end
@@ -546,7 +545,7 @@ module OctridevResend
     SPAM = 'spam'
     SENT = 'sent'
     TRASH = 'trash'
-    VALUES = ['inbox', 'archive', 'spam', 'sent', 'trash'].freeze
+    VALUES = %w[inbox archive spam sent trash].freeze
     def self.from_value(value)
       value
     end
@@ -641,7 +640,7 @@ module OctridevResend
   module InboxThreadEmailDirection
     INBOUND = 'inbound'
     OUTBOUND = 'outbound'
-    VALUES = ['inbound', 'outbound'].freeze
+    VALUES = %w[inbound outbound].freeze
     def self.from_value(value)
       value
     end
@@ -654,8 +653,7 @@ module OctridevResend
       size: 'size'
     }.freeze
     REQUIRED_FIELDS = %i[id filename size].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[filename size].freeze
 
     # @return [String] The ID of the attachment.

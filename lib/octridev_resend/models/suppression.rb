@@ -108,7 +108,7 @@ module OctridevResend
     BOUNCE = 'bounce'
     COMPLAINT = 'complaint'
     MANUAL = 'manual'
-    VALUES = ['bounce', 'complaint', 'manual'].freeze
+    VALUES = %w[bounce complaint manual].freeze
     def self.from_value(value)
       value
     end

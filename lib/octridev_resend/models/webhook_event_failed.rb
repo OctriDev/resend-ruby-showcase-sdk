@@ -9,8 +9,7 @@ module OctridevResend
       reason: 'reason'
     }.freeze
     REQUIRED_FIELDS = %i[reason].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Reason for the email failure (e.g., `reached_daily_quota`).

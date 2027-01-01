@@ -9,8 +9,7 @@ module OctridevResend
       emails: 'emails'
     }.freeze
     REQUIRED_FIELDS = %i[emails].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Email addresses to suppress.
@@ -40,8 +39,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the object.
@@ -108,8 +106,7 @@ module OctridevResend
       ids: 'ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Email addresses to remove from the suppression
@@ -144,8 +141,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the object.
@@ -213,8 +209,7 @@ module OctridevResend
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Email address to suppress.
@@ -244,8 +239,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -324,7 +318,7 @@ module OctridevResend
     BOUNCE = 'bounce'
     COMPLAINT = 'complaint'
     MANUAL = 'manual'
-    VALUES = ['bounce', 'complaint', 'manual'].freeze
+    VALUES = %w[bounce complaint manual].freeze
     def self.from_value(value)
       value
     end
@@ -379,6 +373,7 @@ module OctridevResend
 
   class ListSuppressionsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -427,7 +422,7 @@ module OctridevResend
     BOUNCE = 'bounce'
     COMPLAINT = 'complaint'
     MANUAL = 'manual'
-    VALUES = ['bounce', 'complaint', 'manual'].freeze
+    VALUES = %w[bounce complaint manual].freeze
     def self.from_value(value)
       value
     end
@@ -440,8 +435,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -474,7 +468,7 @@ module OctridevResend
     BOUNCE = 'bounce'
     COMPLAINT = 'complaint'
     MANUAL = 'manual'
-    VALUES = ['bounce', 'complaint', 'manual'].freeze
+    VALUES = %w[bounce complaint manual].freeze
     def self.from_value(value)
       value
     end

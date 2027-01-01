@@ -170,7 +170,7 @@ module OctridevResend
     EU_WEST_1 = 'eu-west-1'
     SA_EAST_1 = 'sa-east-1'
     AP_NORTHEAST_1 = 'ap-northeast-1'
-    VALUES = ['us-east-1', 'eu-west-1', 'sa-east-1', 'ap-northeast-1'].freeze
+    VALUES = %w[us-east-1 eu-west-1 sa-east-1 ap-northeast-1].freeze
     def self.from_value(value)
       value
     end
@@ -183,8 +183,8 @@ module OctridevResend
     FAILED = 'failed'
     PENDING = 'pending'
     NOT_STARTED = 'not_started'
-    VALUES = [
-      'verified', 'partially_verified', 'partially_failed', 'failed', 'pending', 'not_started'
+    VALUES = %w[
+      verified partially_verified partially_failed failed pending not_started
     ].freeze
     def self.from_value(value)
       value

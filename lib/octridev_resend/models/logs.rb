@@ -6,6 +6,7 @@
 module OctridevResend
   class ListLogsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -113,7 +114,7 @@ module OctridevResend
     DELETE = 'DELETE'
     PATCH = 'PATCH'
     OPTIONS = 'OPTIONS'
-    VALUES = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'].freeze
+    VALUES = %w[GET POST PUT DELETE PATCH OPTIONS].freeze
     def self.from_value(value)
       value
     end
@@ -174,7 +175,7 @@ module OctridevResend
     DELETE = 'DELETE'
     PATCH = 'PATCH'
     OPTIONS = 'OPTIONS'
-    VALUES = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'].freeze
+    VALUES = %w[GET POST PUT DELETE PATCH OPTIONS].freeze
     def self.from_value(value)
       value
     end

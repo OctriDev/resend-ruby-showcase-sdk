@@ -132,7 +132,7 @@ module OctridevResend
   module InboxEventDraftType
     STANDALONE = 'standalone'
     REPLY = 'reply'
-    VALUES = ['standalone', 'reply'].freeze
+    VALUES = %w[standalone reply].freeze
     def self.from_value(value)
       value
     end
@@ -215,7 +215,7 @@ module OctridevResend
   module InboxEventEmailDirection
     INBOUND = 'inbound'
     OUTBOUND = 'outbound'
-    VALUES = ['inbound', 'outbound'].freeze
+    VALUES = %w[inbound outbound].freeze
     def self.from_value(value)
       value
     end
@@ -229,8 +229,7 @@ module OctridevResend
       size: 'size'
     }.freeze
     REQUIRED_FIELDS = %i[id filename size].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[filename size].freeze
 
     # @return [String] The ID of the attachment.
@@ -263,7 +262,7 @@ module OctridevResend
     DASHBOARD = 'dashboard'
     AGENT = 'agent'
     SYSTEM = 'system'
-    VALUES = ['api', 'dashboard', 'agent', 'system'].freeze
+    VALUES = %w[api dashboard agent system].freeze
     def self.from_value(value)
       value
     end

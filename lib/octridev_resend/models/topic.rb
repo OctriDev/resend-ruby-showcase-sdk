@@ -167,7 +167,7 @@ module OctridevResend
   module TopicEventDataDefaultSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end

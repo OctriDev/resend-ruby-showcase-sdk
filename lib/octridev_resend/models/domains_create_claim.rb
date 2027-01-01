@@ -60,7 +60,7 @@ module OctridevResend
     EU_WEST_1 = 'eu-west-1'
     SA_EAST_1 = 'sa-east-1'
     AP_NORTHEAST_1 = 'ap-northeast-1'
-    VALUES = ['us-east-1', 'eu-west-1', 'sa-east-1', 'ap-northeast-1'].freeze
+    VALUES = %w[us-east-1 eu-west-1 sa-east-1 ap-northeast-1].freeze
     def self.from_value(value)
       value
     end
@@ -136,7 +136,7 @@ module OctridevResend
     EU_WEST_1 = 'eu-west-1'
     SA_EAST_1 = 'sa-east-1'
     AP_NORTHEAST_1 = 'ap-northeast-1'
-    VALUES = ['us-east-1', 'eu-west-1', 'sa-east-1', 'ap-northeast-1'].freeze
+    VALUES = %w[us-east-1 eu-west-1 sa-east-1 ap-northeast-1].freeze
     def self.from_value(value)
       value
     end
@@ -145,7 +145,7 @@ module OctridevResend
   module CreateDomainRequestTls
     OPPORTUNISTIC = 'opportunistic'
     ENFORCED = 'enforced'
-    VALUES = ['opportunistic', 'enforced'].freeze
+    VALUES = %w[opportunistic enforced].freeze
     def self.from_value(value)
       value
     end
@@ -224,8 +224,8 @@ module OctridevResend
     NOT_STARTED = 'not_started'
     PARTIALLY_VERIFIED = 'partially_verified'
     PARTIALLY_FAILED = 'partially_failed'
-    VALUES = [
-      'pending', 'verified', 'failed', 'not_started', 'partially_verified', 'partially_failed'
+    VALUES = %w[
+      pending verified failed not_started partially_verified partially_failed
     ].freeze
     def self.from_value(value)
       value
@@ -239,8 +239,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
@@ -344,8 +343,8 @@ module OctridevResend
     NOT_STARTED = 'not_started'
     PARTIALLY_VERIFIED = 'partially_verified'
     PARTIALLY_FAILED = 'partially_failed'
-    VALUES = [
-      'pending', 'verified', 'failed', 'not_started', 'partially_verified', 'partially_failed'
+    VALUES = %w[
+      pending verified failed not_started partially_verified partially_failed
     ].freeze
     def self.from_value(value)
       value
@@ -398,7 +397,7 @@ module OctridevResend
   module DomainCapabilitiesReceiving
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -407,7 +406,7 @@ module OctridevResend
   module DomainCapabilitiesSending
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -492,7 +491,7 @@ module OctridevResend
     GRACE_PERIOD = 'grace_period'
     RECENT_OWNER_ACTIVITY = 'recent_owner_activity'
     PENDING_SCHEDULED_EMAILS = 'pending_scheduled_emails'
-    VALUES = ['grace_period', 'recent_owner_activity', 'pending_scheduled_emails'].freeze
+    VALUES = %w[grace_period recent_owner_activity pending_scheduled_emails].freeze
     def self.from_value(value)
       value
     end
@@ -503,7 +502,7 @@ module OctridevResend
     EU_WEST_1 = 'eu-west-1'
     SA_EAST_1 = 'sa-east-1'
     AP_NORTHEAST_1 = 'ap-northeast-1'
-    VALUES = ['us-east-1', 'eu-west-1', 'sa-east-1', 'ap-northeast-1'].freeze
+    VALUES = %w[us-east-1 eu-west-1 sa-east-1 ap-northeast-1].freeze
     def self.from_value(value)
       value
     end
@@ -518,8 +517,8 @@ module OctridevResend
     SUPERSEDED = 'superseded'
     CANCELED = 'canceled'
     FAILED = 'failed'
-    VALUES = [
-      'pending', 'verified', 'completed', 'blocked', 'expired', 'superseded', 'canceled', 'failed'
+    VALUES = %w[
+      pending verified completed blocked expired superseded canceled failed
     ].freeze
     def self.from_value(value)
       value
@@ -644,7 +643,7 @@ module OctridevResend
     RECEIVING = 'Receiving'
     TRACKING = 'Tracking'
     TRACKING_CAA = 'TrackingCAA'
-    VALUES = ['SPF', 'DKIM', 'Receiving', 'Tracking', 'TrackingCAA'].freeze
+    VALUES = %w[SPF DKIM Receiving Tracking TrackingCAA].freeze
     def self.from_value(value)
       value
     end
@@ -656,7 +655,7 @@ module OctridevResend
     FAILED = 'failed'
     TEMPORARY_FAILURE = 'temporary_failure'
     NOT_STARTED = 'not_started'
-    VALUES = ['pending', 'verified', 'failed', 'temporary_failure', 'not_started'].freeze
+    VALUES = %w[pending verified failed temporary_failure not_started].freeze
     def self.from_value(value)
       value
     end
@@ -667,7 +666,7 @@ module OctridevResend
     TXT = 'TXT'
     CNAME = 'CNAME'
     CAA = 'CAA'
-    VALUES = ['MX', 'TXT', 'CNAME', 'CAA'].freeze
+    VALUES = %w[MX TXT CNAME CAA].freeze
     def self.from_value(value)
       value
     end

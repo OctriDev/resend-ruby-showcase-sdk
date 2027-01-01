@@ -13,8 +13,7 @@ module OctridevResend
       resets_at: 'resets_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[limit].freeze
 
     # @return [Integer] Emails sent and received in the current day.
@@ -56,8 +55,7 @@ module OctridevResend
       resets_at: 'resets_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Emails sent and received in the current billing period.
@@ -131,8 +129,7 @@ module OctridevResend
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Contacts currently stored.
@@ -164,8 +161,7 @@ module OctridevResend
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[limit].freeze
 
     # @return [Integer] Segments currently created.
@@ -198,8 +194,7 @@ module OctridevResend
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[limit].freeze
 
     # @return [Integer] Broadcasts sent.
@@ -232,8 +227,7 @@ module OctridevResend
       next_increase_at: 'next_increase_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[limit next_increase_at].freeze
 
     # @return [Integer] AI credits consumed in the current period.
@@ -269,8 +263,7 @@ module OctridevResend
       resets_at: 'resets_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Automation runs in the current billing period.
@@ -304,8 +297,7 @@ module OctridevResend
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[limit].freeze
 
     # @return [Integer] Domains currently added.
@@ -337,8 +329,7 @@ module OctridevResend
       duration: 'duration'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of requests allowed per `duration`.
@@ -405,7 +396,13 @@ module OctridevResend
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :emails, :contacts, :segments, :broadcasts, :ai_credits, :automation_runs, :domains,
+    attr_reader :emails,
+                :contacts,
+                :segments,
+                :broadcasts,
+                :ai_credits,
+                :automation_runs,
+                :domains,
                 :rate_limit
     # @return [String] The type of object.
     attr_reader :object

@@ -9,8 +9,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the sent email.
@@ -149,9 +148,9 @@ module OctridevResend
     SCHEDULED = 'scheduled'
     SENT = 'sent'
     SUPPRESSED = 'suppressed'
-    VALUES = [
-      'bounced', 'canceled', 'clicked', 'complained', 'delivered', 'delivery_delayed', 'failed',
-      'opened', 'queued', 'scheduled', 'sent', 'suppressed'
+    VALUES = %w[
+      bounced canceled clicked complained delivered delivery_delayed failed
+      opened queued scheduled sent suppressed
     ].freeze
     def self.from_value(value)
       value
@@ -171,8 +170,7 @@ module OctridevResend
       broadcast_name: 'broadcast_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Present when `period` is in `dimensions`.
@@ -214,8 +212,7 @@ module OctridevResend
       variables: 'variables'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The id of the published email template.
@@ -243,6 +240,7 @@ module OctridevResend
 
   class GetEmailsMetricsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       start_date: 'start_date',
@@ -317,7 +315,7 @@ module OctridevResend
     DOMAIN = 'domain'
     EMAIL = 'email'
     BROADCAST = 'broadcast'
-    VALUES = ['period', 'domain', 'email', 'broadcast'].freeze
+    VALUES = %w[period domain email broadcast].freeze
     def self.from_value(value)
       value
     end
@@ -328,7 +326,7 @@ module OctridevResend
     DAILY = 'daily'
     WEEKLY = 'weekly'
     MONTHLY = 'monthly'
-    VALUES = ['hourly', 'daily', 'weekly', 'monthly'].freeze
+    VALUES = %w[hourly daily weekly monthly].freeze
     def self.from_value(value)
       value
     end
@@ -339,7 +337,7 @@ module OctridevResend
     DOMAIN = 'domain'
     EMAIL = 'email'
     BROADCAST = 'broadcast'
-    VALUES = ['period', 'domain', 'email', 'broadcast'].freeze
+    VALUES = %w[period domain email broadcast].freeze
     def self.from_value(value)
       value
     end
@@ -350,7 +348,7 @@ module OctridevResend
     DAILY = 'daily'
     WEEKLY = 'weekly'
     MONTHLY = 'monthly'
-    VALUES = ['hourly', 'daily', 'weekly', 'monthly'].freeze
+    VALUES = %w[hourly daily weekly monthly].freeze
     def self.from_value(value)
       value
     end
@@ -379,11 +377,11 @@ module OctridevResend
     BOUNCE_RATE = 'bounce_rate'
     COMPLAINT_RATE = 'complaint_rate'
     UNSUBSCRIBE_RATE = 'unsubscribe_rate'
-    VALUES = [
-      'received', 'delivered', 'complained', 'suppressed', 'bounced', 'bounced_transient',
-      'bounced_permanent', 'bounced_undetermined', 'opened', 'clicked', 'unsubscribed',
-      'delivery_delayed', 'failed', 'sent', 'unique_opened', 'unique_clicked', 'delivery_rate',
-      'open_rate', 'click_rate', 'bounce_rate', 'complaint_rate', 'unsubscribe_rate'
+    VALUES = %w[
+      received delivered complained suppressed bounced bounced_transient
+      bounced_permanent bounced_undetermined opened clicked unsubscribed
+      delivery_delayed failed sent unique_opened unique_clicked delivery_rate
+      open_rate click_rate bounce_rate complaint_rate unsubscribe_rate
     ].freeze
     def self.from_value(value)
       value
@@ -392,6 +390,7 @@ module OctridevResend
 
   class ListEmailsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -525,8 +524,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the sent email.
@@ -555,8 +553,7 @@ module OctridevResend
       expires_in: 'expires_in'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] How long the link stays valid for, as a duration like
@@ -588,8 +585,7 @@ module OctridevResend
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
@@ -623,8 +619,7 @@ module OctridevResend
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the email tag. It can only contain ASCII
@@ -659,8 +654,7 @@ module OctridevResend
       scheduled_at: 'scheduled_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Schedule email to be sent later. The date should be in ISO

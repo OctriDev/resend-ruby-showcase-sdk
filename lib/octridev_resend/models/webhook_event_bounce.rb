@@ -59,9 +59,9 @@ module OctridevResend
     MESSAGE_TOO_LARGE = 'MessageTooLarge'
     CONTENT_REJECTED = 'ContentRejected'
     ATTACHMENT_REJECTED = 'AttachmentRejected'
-    VALUES = [
-      'Undetermined', 'General', 'NoEmail', 'MailboxFull', 'MessageTooLarge', 'ContentRejected',
-      'AttachmentRejected'
+    VALUES = %w[
+      Undetermined General NoEmail MailboxFull MessageTooLarge ContentRejected
+      AttachmentRejected
     ].freeze
     def self.from_value(value)
       value
@@ -72,7 +72,7 @@ module OctridevResend
     UNDETERMINED = 'Undetermined'
     TRANSIENT = 'Transient'
     PERMANENT = 'Permanent'
-    VALUES = ['Undetermined', 'Transient', 'Permanent'].freeze
+    VALUES = %w[Undetermined Transient Permanent].freeze
     def self.from_value(value)
       value
     end

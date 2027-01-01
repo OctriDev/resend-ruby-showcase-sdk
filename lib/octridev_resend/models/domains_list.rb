@@ -69,8 +69,8 @@ module OctridevResend
     NOT_STARTED = 'not_started'
     PARTIALLY_VERIFIED = 'partially_verified'
     PARTIALLY_FAILED = 'partially_failed'
-    VALUES = [
-      'pending', 'verified', 'failed', 'not_started', 'partially_verified', 'partially_failed'
+    VALUES = %w[
+      pending verified failed not_started partially_verified partially_failed
     ].freeze
     def self.from_value(value)
       value
@@ -79,6 +79,7 @@ module OctridevResend
 
   class ListDomainsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -173,7 +174,7 @@ module OctridevResend
   module UpdateDomainOptionsTls
     OPPORTUNISTIC = 'opportunistic'
     ENFORCED = 'enforced'
-    VALUES = ['opportunistic', 'enforced'].freeze
+    VALUES = %w[opportunistic enforced].freeze
     def self.from_value(value)
       value
     end
@@ -185,8 +186,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the updated domain.
@@ -218,8 +218,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.

@@ -11,8 +11,7 @@ module OctridevResend
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[id name color].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the label.
@@ -55,8 +54,7 @@ module OctridevResend
       attachments: 'attachments'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :subject, :body, :from, :to, :cc, :bcc, :attachments
@@ -237,7 +235,7 @@ module OctridevResend
     SPAM = 'spam'
     SENT = 'sent'
     TRASH = 'trash'
-    VALUES = ['inbox', 'archive', 'spam', 'sent', 'trash'].freeze
+    VALUES = %w[inbox archive spam sent trash].freeze
     def self.from_value(value)
       value
     end

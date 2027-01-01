@@ -11,8 +11,7 @@ module OctridevResend
       filter: 'filter'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the segment.
@@ -46,8 +45,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the segment.
@@ -83,8 +81,7 @@ module OctridevResend
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the segment.
@@ -126,8 +123,7 @@ module OctridevResend
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unique identifier for the segment.
@@ -159,6 +155,7 @@ module OctridevResend
 
   class ListSegmentsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -210,8 +207,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the segment.
@@ -244,8 +240,7 @@ module OctridevResend
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the segment.
@@ -275,8 +270,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the segment.

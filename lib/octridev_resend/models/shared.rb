@@ -13,8 +13,7 @@ module OctridevResend
       content_id: 'content_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Content of an attached file.
@@ -106,6 +105,7 @@ module OctridevResend
 
   class ListAttachmentsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -153,7 +153,7 @@ module OctridevResend
   module ListAttachmentsResponseDataItemContentDisposition
     INLINE = 'inline'
     ATTACHMENT = 'attachment'
-    VALUES = ['inline', 'attachment'].freeze
+    VALUES = %w[inline attachment].freeze
     def self.from_value(value)
       value
     end
@@ -169,8 +169,7 @@ module OctridevResend
       unsubscribed: 'unsubscribed'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[first_name last_name].freeze
 
     # @return [String] Unique identifier for the contact.
@@ -206,6 +205,7 @@ module OctridevResend
 
   class ListContactsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -312,7 +312,7 @@ module OctridevResend
   module RetrievedAttachmentContentDisposition
     INLINE = 'inline'
     ATTACHMENT = 'attachment'
-    VALUES = ['inline', 'attachment'].freeze
+    VALUES = %w[inline attachment].freeze
     def self.from_value(value)
       value
     end

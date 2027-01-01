@@ -363,7 +363,7 @@ module OctridevResend
     ARCHIVE = 'archive'
     SPAM = 'spam'
     TRASH = 'trash'
-    VALUES = ['inbox', 'archive', 'spam', 'trash'].freeze
+    VALUES = %w[inbox archive spam trash].freeze
     def self.from_value(value)
       value
     end
@@ -374,7 +374,7 @@ module OctridevResend
     ARCHIVE = 'archive'
     SPAM = 'spam'
     TRASH = 'trash'
-    VALUES = ['inbox', 'archive', 'spam', 'trash'].freeze
+    VALUES = %w[inbox archive spam trash].freeze
     def self.from_value(value)
       value
     end

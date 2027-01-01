@@ -11,8 +11,7 @@ module OctridevResend
       segment_id: 'segment_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The object type.
@@ -95,7 +94,7 @@ module OctridevResend
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     FAILED = 'failed'
-    VALUES = ['queued', 'in_progress', 'completed', 'failed'].freeze
+    VALUES = %w[queued in_progress completed failed].freeze
     def self.from_value(value)
       value
     end
@@ -110,8 +109,7 @@ module OctridevResend
       failed: 'failed'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Total number of rows processed by the import.
@@ -148,7 +146,7 @@ module OctridevResend
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     FAILED = 'failed'
-    VALUES = ['queued', 'in_progress', 'completed', 'failed'].freeze
+    VALUES = %w[queued in_progress completed failed].freeze
     def self.from_value(value)
       value
     end
@@ -207,7 +205,7 @@ module OctridevResend
   module CreateContactImportOptionsOnConflict
     UPSERT = 'upsert'
     SKIP = 'skip'
-    VALUES = ['upsert', 'skip'].freeze
+    VALUES = %w[upsert skip].freeze
     def self.from_value(value)
       value
     end
@@ -219,8 +217,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -251,8 +248,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The segment ID
@@ -377,7 +373,7 @@ module OctridevResend
   module CreateContactOptionsTopicsItemSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end
@@ -389,8 +385,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -478,8 +473,7 @@ module OctridevResend
       properties: 'properties'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[first_name last_name].freeze
 
     # @return [String] Type of the response object.
@@ -562,6 +556,7 @@ module OctridevResend
 
   class GetContactTopicsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -609,7 +604,7 @@ module OctridevResend
   module GetContactTopicsResponseSuccessDataItemSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end
@@ -617,6 +612,7 @@ module OctridevResend
 
   class ListContactImportsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',

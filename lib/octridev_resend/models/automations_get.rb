@@ -69,7 +69,7 @@ module OctridevResend
   module AutomationStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -122,7 +122,7 @@ module OctridevResend
     CONDITION_NOT_MET = 'condition_not_met'
     TIMEOUT = 'timeout'
     EVENT_RECEIVED = 'event_received'
-    VALUES = ['default', 'condition_met', 'condition_not_met', 'timeout', 'event_received'].freeze
+    VALUES = %w[default condition_met condition_not_met timeout event_received].freeze
     def self.from_value(value)
       value
     end
@@ -176,7 +176,7 @@ module OctridevResend
   module AutomationListItemStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -242,7 +242,7 @@ module OctridevResend
     COMPLETED = 'completed'
     FAILED = 'failed'
     CANCELLED = 'cancelled'
-    VALUES = ['running', 'completed', 'failed', 'cancelled'].freeze
+    VALUES = %w[running completed failed cancelled].freeze
     def self.from_value(value)
       value
     end
@@ -299,7 +299,7 @@ module OctridevResend
     COMPLETED = 'completed'
     FAILED = 'failed'
     CANCELLED = 'cancelled'
-    VALUES = ['running', 'completed', 'failed', 'cancelled'].freeze
+    VALUES = %w[running completed failed cancelled].freeze
     def self.from_value(value)
       value
     end
@@ -369,9 +369,9 @@ module OctridevResend
     CONTACT_UPDATE = 'contact_update'
     CONTACT_DELETE = 'contact_delete'
     ADD_TO_SEGMENT = 'add_to_segment'
-    VALUES = [
-      'trigger', 'send_email', 'delay', 'wait_for_event', 'condition', 'contact_update',
-      'contact_delete', 'add_to_segment'
+    VALUES = %w[
+      trigger send_email delay wait_for_event condition contact_update
+      contact_delete add_to_segment
     ].freeze
     def self.from_value(value)
       value
@@ -381,7 +381,7 @@ module OctridevResend
   module AutomationsListStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -443,9 +443,9 @@ module OctridevResend
     CONTACT_UPDATE = 'contact_update'
     CONTACT_DELETE = 'contact_delete'
     ADD_TO_SEGMENT = 'add_to_segment'
-    VALUES = [
-      'trigger', 'send_email', 'delay', 'wait_for_event', 'condition', 'contact_update',
-      'contact_delete', 'add_to_segment'
+    VALUES = %w[
+      trigger send_email delay wait_for_event condition contact_update
+      contact_delete add_to_segment
     ].freeze
     def self.from_value(value)
       value
@@ -505,9 +505,9 @@ module OctridevResend
     CONTACT_UPDATE = 'contact_update'
     CONTACT_DELETE = 'contact_delete'
     ADD_TO_SEGMENT = 'add_to_segment'
-    VALUES = [
-      'trigger', 'send_email', 'delay', 'wait_for_event', 'condition', 'contact_update',
-      'contact_delete', 'add_to_segment'
+    VALUES = %w[
+      trigger send_email delay wait_for_event condition contact_update
+      contact_delete add_to_segment
     ].freeze
     def self.from_value(value)
       value
@@ -568,7 +568,7 @@ module OctridevResend
   module CreateAutomationRequestStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -580,8 +580,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -614,8 +613,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -649,8 +647,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.

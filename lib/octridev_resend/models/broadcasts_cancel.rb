@@ -10,8 +10,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the broadcast.
@@ -53,8 +52,7 @@ module OctridevResend
       scheduled_at: 'scheduled_at'
     }.freeze
     REQUIRED_FIELDS = %i[segment_id from subject].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the broadcast.
@@ -111,8 +109,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the broadcast.
@@ -144,8 +141,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the duplicated broadcast.
@@ -190,8 +186,7 @@ module OctridevResend
       topic_id: 'topic_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[audience_id segment_id text html topic_id].freeze
 
     # @return [String] Unique identifier for the broadcast.
@@ -255,8 +250,7 @@ module OctridevResend
       unique_clicks: 'unique_clicks'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] An opaque cursor for this row, used only for pagination. It
@@ -289,6 +283,7 @@ module OctridevResend
 
   class ListBroadcastClickedLinksResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -339,8 +334,7 @@ module OctridevResend
       clicks: 'clicks'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The clicked URL.
@@ -426,6 +420,7 @@ module OctridevResend
 
   class ListBroadcastRecipientsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -474,7 +469,7 @@ module OctridevResend
     PERMANENT = 'permanent'
     TRANSIENT = 'transient'
     UNDETERMINED = 'undetermined'
-    VALUES = ['permanent', 'transient', 'undetermined'].freeze
+    VALUES = %w[permanent transient undetermined].freeze
     def self.from_value(value)
       value
     end
@@ -493,8 +488,7 @@ module OctridevResend
       topic_id: 'topic_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unique identifier for the broadcast.
@@ -538,6 +532,7 @@ module OctridevResend
 
   class ListBroadcastsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -586,7 +581,7 @@ module OctridevResend
     PERMANENT = 'permanent'
     TRANSIENT = 'transient'
     UNDETERMINED = 'undetermined'
-    VALUES = ['permanent', 'transient', 'undetermined'].freeze
+    VALUES = %w[permanent transient undetermined].freeze
     def self.from_value(value)
       value
     end
@@ -601,8 +596,8 @@ module OctridevResend
     COMPLAINED = 'complained'
     UNSUBSCRIBED = 'unsubscribed'
     SUPPRESSED = 'suppressed'
-    VALUES = [
-      'sent', 'delivered', 'opened', 'clicked', 'bounced', 'complained', 'unsubscribed', 'suppressed'
+    VALUES = %w[
+      sent delivered opened clicked bounced complained unsubscribed suppressed
     ].freeze
     def self.from_value(value)
       value
@@ -616,8 +611,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the broadcast.
@@ -651,8 +645,7 @@ module OctridevResend
       scheduled_at: 'scheduled_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Schedule email to be sent later. The date should be in ISO

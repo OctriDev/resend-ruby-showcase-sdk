@@ -55,7 +55,7 @@ module OctridevResend
   module CreateTopicOptionsDefaultSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end
@@ -64,7 +64,7 @@ module OctridevResend
   module CreateTopicOptionsVisibility
     PUBLIC = 'public'
     PRIVATE = 'private'
-    VALUES = ['public', 'private'].freeze
+    VALUES = %w[public private].freeze
     def self.from_value(value)
       value
     end
@@ -76,8 +76,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the topic.
@@ -161,7 +160,7 @@ module OctridevResend
   module GetTopicResponseSuccessDefaultSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end
@@ -170,7 +169,7 @@ module OctridevResend
   module GetTopicResponseSuccessVisibility
     PUBLIC = 'public'
     PRIVATE = 'private'
-    VALUES = ['public', 'private'].freeze
+    VALUES = %w[public private].freeze
     def self.from_value(value)
       value
     end
@@ -231,6 +230,7 @@ module OctridevResend
 
   class ListTopicsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -278,7 +278,7 @@ module OctridevResend
   module ListTopicsResponseSuccessDataItemDefaultSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end
@@ -287,7 +287,7 @@ module OctridevResend
   module ListTopicsResponseSuccessDataItemVisibility
     PUBLIC = 'public'
     PRIVATE = 'private'
-    VALUES = ['public', 'private'].freeze
+    VALUES = %w[public private].freeze
     def self.from_value(value)
       value
     end
@@ -300,8 +300,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the topic.
@@ -371,7 +370,7 @@ module OctridevResend
   module UpdateTopicOptionsVisibility
     PUBLIC = 'public'
     PRIVATE = 'private'
-    VALUES = ['public', 'private'].freeze
+    VALUES = %w[public private].freeze
     def self.from_value(value)
       value
     end
@@ -383,8 +382,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the topic.

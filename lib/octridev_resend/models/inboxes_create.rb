@@ -86,8 +86,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[object id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -119,8 +118,7 @@ module OctridevResend
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the label. Max 64 characters. Leading and
@@ -156,8 +154,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[object id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -191,8 +188,7 @@ module OctridevResend
       forwarding: 'forwarding'
     }.freeze
     REQUIRED_FIELDS = %i[email_address].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The inbox email address on one of your domains. The API
@@ -238,8 +234,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[object id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.

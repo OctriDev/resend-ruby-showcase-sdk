@@ -54,7 +54,7 @@ module OctridevResend
   module WebhookEventSuppressedReason
     PREVIOUS_BOUNCE = 'previous_bounce'
     PREVIOUS_COMPLAINT = 'previous_complaint'
-    VALUES = ['previous_bounce', 'previous_complaint'].freeze
+    VALUES = %w[previous_bounce previous_complaint].freeze
     def self.from_value(value)
       value
     end
@@ -63,7 +63,7 @@ module OctridevResend
   module WebhookEventSuppressedType
     SUPPRESSED = 'Suppressed'
     ON_ACCOUNT_SUPPRESSION_LIST = 'OnAccountSuppressionList'
-    VALUES = ['Suppressed', 'OnAccountSuppressionList'].freeze
+    VALUES = %w[Suppressed OnAccountSuppressionList].freeze
     def self.from_value(value)
       value
     end

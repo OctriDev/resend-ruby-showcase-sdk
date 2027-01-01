@@ -82,7 +82,7 @@ module OctridevResend
     FAILED = 'failed'
     TEMPORARY_FAILURE = 'temporary_failure'
     NOT_STARTED = 'not_started'
-    VALUES = ['pending', 'verified', 'failed', 'temporary_failure', 'not_started'].freeze
+    VALUES = %w[pending verified failed temporary_failure not_started].freeze
     def self.from_value(value)
       value
     end
@@ -93,7 +93,7 @@ module OctridevResend
     TXT = 'TXT'
     CNAME = 'CNAME'
     CAA = 'CAA'
-    VALUES = ['MX', 'TXT', 'CNAME', 'CAA'].freeze
+    VALUES = %w[MX TXT CNAME CAA].freeze
     def self.from_value(value)
       value
     end

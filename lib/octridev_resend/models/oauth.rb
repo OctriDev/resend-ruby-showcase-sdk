@@ -6,6 +6,7 @@
 module OctridevResend
   class ListOAuthGrantsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -55,8 +56,7 @@ module OctridevResend
       logo_uri: 'logo_uri'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[logo_uri].freeze
 
     # @return [String] The name of the OAuth client.

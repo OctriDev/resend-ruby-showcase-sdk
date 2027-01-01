@@ -10,8 +10,7 @@ module OctridevResend
       schema: 'schema'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[schema].freeze
 
     # @return [String] The name of the event. Cannot start with the reserved
@@ -46,8 +45,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -83,8 +81,7 @@ module OctridevResend
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[schema updated_at].freeze
 
     # @return [String] Type of the response object.
@@ -128,8 +125,7 @@ module OctridevResend
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[schema updated_at].freeze
 
     # @return [String] The event ID.
@@ -164,6 +160,7 @@ module OctridevResend
 
   class ListEventsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -214,8 +211,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -251,8 +247,7 @@ module OctridevResend
       payload: 'payload'
     }.freeze
     REQUIRED_FIELDS = %i[event].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the event to send.
@@ -291,8 +286,7 @@ module OctridevResend
       event: 'event'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -323,8 +317,7 @@ module OctridevResend
       schema: 'schema'
     }.freeze
     REQUIRED_FIELDS = %i[schema].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[schema].freeze
 
     # @return [Hash] A flat key/type map defining the event payload schema. Set to
@@ -356,8 +349,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.

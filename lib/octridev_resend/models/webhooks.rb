@@ -10,8 +10,7 @@ module OctridevResend
       events: 'events'
     }.freeze
     REQUIRED_FIELDS = %i[endpoint events].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The URL where webhook events will be sent.
@@ -44,8 +43,7 @@ module OctridevResend
       signing_secret: 'signing_secret'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
@@ -80,8 +78,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
@@ -170,7 +167,7 @@ module OctridevResend
     ATTEMPTING = 'attempting'
     SUCCESS = 'success'
     FAILED = 'failed'
-    VALUES = ['pending', 'attempting', 'success', 'failed'].freeze
+    VALUES = %w[pending attempting success failed].freeze
     def self.from_value(value)
       value
     end
@@ -187,8 +184,7 @@ module OctridevResend
       signing_secret: 'signing_secret'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[events].freeze
 
     # @return [String] The type of object.
@@ -266,6 +262,7 @@ module OctridevResend
 
   class ListWebhookEventAttemptsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -356,6 +353,7 @@ module OctridevResend
 
   class ListWebhookEventsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -405,7 +403,7 @@ module OctridevResend
     ATTEMPTING = 'attempting'
     SUCCESS = 'success'
     FAILED = 'failed'
-    VALUES = ['pending', 'attempting', 'success', 'failed'].freeze
+    VALUES = %w[pending attempting success failed].freeze
     def self.from_value(value)
       value
     end
@@ -420,8 +418,7 @@ module OctridevResend
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[events].freeze
 
     # @return [String] The ID of the webhook.
@@ -455,6 +452,7 @@ module OctridevResend
 
   class ListWebhooksResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -505,8 +503,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
@@ -539,8 +536,7 @@ module OctridevResend
       signing_secret: 'signing_secret'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
@@ -610,7 +606,7 @@ module OctridevResend
   module UpdateWebhookRequestStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -622,8 +618,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.

@@ -64,8 +64,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the template.
@@ -97,8 +96,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the duplicated template.
@@ -126,6 +124,7 @@ module OctridevResend
 
   class ListTemplatesResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       data: 'data',
@@ -175,8 +174,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the template.
@@ -209,8 +207,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -322,7 +319,7 @@ module OctridevResend
   module TemplateStatus
     DRAFT = 'draft'
     PUBLISHED = 'published'
-    VALUES = ['draft', 'published'].freeze
+    VALUES = %w[draft published].freeze
     def self.from_value(value)
       value
     end
@@ -382,7 +379,7 @@ module OctridevResend
   module TemplateListItemStatus
     DRAFT = 'draft'
     PUBLISHED = 'published'
-    VALUES = ['draft', 'published'].freeze
+    VALUES = %w[draft published].freeze
     def self.from_value(value)
       value
     end
@@ -442,7 +439,7 @@ module OctridevResend
     BOOLEAN = 'boolean'
     OBJECT = 'object'
     LIST = 'list'
-    VALUES = ['string', 'number', 'boolean', 'object', 'list'].freeze
+    VALUES = %w[string number boolean object list].freeze
     def self.from_value(value)
       value
     end
@@ -493,7 +490,7 @@ module OctridevResend
     BOOLEAN = 'boolean'
     OBJECT = 'object'
     LIST = 'list'
-    VALUES = ['string', 'number', 'boolean', 'object', 'list'].freeze
+    VALUES = %w[string number boolean object list].freeze
     def self.from_value(value)
       value
     end
@@ -559,8 +556,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the template.

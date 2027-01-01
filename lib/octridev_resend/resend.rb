@@ -2800,9 +2800,25 @@ module OctridevResend
   end
 
   class Resend
-    attr_reader :emails, :receiving_emails, :domains, :api_keys, :oauth, :templates, :audiences,
-                :contacts, :broadcasts, :webhooks, :segments, :topics, :contact_properties, :logs,
-                :automations, :events, :suppressions, :usage, :inboxes
+    attr_reader :emails,
+                :receiving_emails,
+                :domains,
+                :api_keys,
+                :oauth,
+                :templates,
+                :audiences,
+                :contacts,
+                :broadcasts,
+                :webhooks,
+                :segments,
+                :topics,
+                :contact_properties,
+                :logs,
+                :automations,
+                :events,
+                :suppressions,
+                :usage,
+                :inboxes
 
     SUB_NAMESPACES = {
       emails: EmailsNamespace,

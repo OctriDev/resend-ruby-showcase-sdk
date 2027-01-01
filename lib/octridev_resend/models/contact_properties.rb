@@ -48,7 +48,7 @@ module OctridevResend
   module CreateContactPropertyOptionsType
     STRING = 'string'
     NUMBER = 'number'
-    VALUES = ['string', 'number'].freeze
+    VALUES = %w[string number].freeze
     def self.from_value(value)
       value
     end
@@ -60,8 +60,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the contact property.
@@ -97,8 +96,7 @@ module OctridevResend
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The object type.
@@ -142,8 +140,7 @@ module OctridevResend
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unique identifier for the contact property.
@@ -178,6 +175,7 @@ module OctridevResend
 
   class ListContactPropertiesResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -229,8 +227,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the contact property.
@@ -264,8 +261,7 @@ module OctridevResend
       fallback_value: 'fallback_value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Object] The default value to use when the property is not set for a
@@ -296,8 +292,7 @@ module OctridevResend
       object: 'object'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the contact property.

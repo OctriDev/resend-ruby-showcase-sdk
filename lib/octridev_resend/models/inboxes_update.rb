@@ -63,9 +63,9 @@ module OctridevResend
     MARK_AS_SPAM = 'mark_as_spam'
     ARCHIVE_THREAD = 'archive_thread'
     DELETE_THREAD = 'delete_thread'
-    VALUES = [
-      'draft_reply', 'forward_thread', 'add_labels', 'assign_thread', 'mark_as_spam', 'archive_thread',
-      'delete_thread'
+    VALUES = %w[
+      draft_reply forward_thread add_labels assign_thread mark_as_spam archive_thread
+      delete_thread
     ].freeze
     def self.from_value(value)
       value
@@ -77,8 +77,8 @@ module OctridevResend
     CONCISE_CASUAL = 'concise_casual'
     EXPANDED_PROFESSIONAL = 'expanded_professional'
     EXPANDED_CASUAL = 'expanded_casual'
-    VALUES = [
-      'concise_professional', 'concise_casual', 'expanded_professional', 'expanded_casual'
+    VALUES = %w[
+      concise_professional concise_casual expanded_professional expanded_casual
     ].freeze
     def self.from_value(value)
       value
@@ -91,8 +91,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[object id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The object type. Always `inbox_agent`.
@@ -195,8 +194,7 @@ module OctridevResend
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A new name for the label. Max 64 characters. Leading and
@@ -231,8 +229,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[object id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -265,8 +262,7 @@ module OctridevResend
       from_name: 'from_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] New internal name for the inbox. Recipients do not see it.
@@ -303,8 +299,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[object id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The object type.
@@ -383,7 +378,7 @@ module OctridevResend
     ARCHIVE = 'archive'
     SPAM = 'spam'
     TRASH = 'trash'
-    VALUES = ['inbox', 'archive', 'spam', 'trash'].freeze
+    VALUES = %w[inbox archive spam trash].freeze
     def self.from_value(value)
       value
     end

@@ -134,7 +134,7 @@ module OctridevResend
   module GetReceivedEmailResponseAttachmentsItemContentDisposition
     INLINE = 'inline'
     ATTACHMENT = 'attachment'
-    VALUES = ['inline', 'attachment'].freeze
+    VALUES = %w[inline attachment].freeze
     def self.from_value(value)
       value
     end
@@ -254,6 +254,7 @@ module OctridevResend
 
   class ListReceivedEmailsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -301,7 +302,7 @@ module OctridevResend
   module ListReceivedEmailsResponseDataItemAttachmentsItemContentDisposition
     INLINE = 'inline'
     ATTACHMENT = 'attachment'
-    VALUES = ['inline', 'attachment'].freeze
+    VALUES = %w[inline attachment].freeze
     def self.from_value(value)
       value
     end

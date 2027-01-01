@@ -10,8 +10,7 @@ module OctridevResend
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[name value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :value

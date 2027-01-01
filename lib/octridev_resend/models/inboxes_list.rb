@@ -6,6 +6,7 @@
 module OctridevResend
   class ListInboxDraftsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -100,6 +101,7 @@ module OctridevResend
 
   class ListInboxesResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -146,6 +148,7 @@ module OctridevResend
 
   class ListInboxLabelsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       data: 'data'
@@ -188,6 +191,7 @@ module OctridevResend
 
   class ListInboxThreadEmailsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -234,6 +238,7 @@ module OctridevResend
 
   class ListInboxThreadsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',

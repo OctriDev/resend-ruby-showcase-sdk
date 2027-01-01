@@ -11,8 +11,7 @@ module OctridevResend
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unique identifier for the segment.
@@ -43,6 +42,7 @@ module OctridevResend
 
   class ListContactSegmentsResponseSuccess
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -95,8 +95,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The object type.
@@ -134,8 +133,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -172,8 +170,7 @@ module OctridevResend
       properties: 'properties'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Email address of the contact.
@@ -212,8 +209,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the response object.
@@ -311,7 +307,7 @@ module OctridevResend
   module UpdateContactTopicsOptionsTopicsItemSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end
@@ -397,7 +393,7 @@ module OctridevResend
   module UpdateContactTopicsResponseSuccessTopicsItemSubscription
     OPT_IN = 'opt_in'
     OPT_OUT = 'opt_out'
-    VALUES = ['opt_in', 'opt_out'].freeze
+    VALUES = %w[opt_in opt_out].freeze
     def self.from_value(value)
       value
     end

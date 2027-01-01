@@ -9,8 +9,7 @@ module OctridevResend
       headers: 'headers'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[headers].freeze
 
     # @return [Hash] Custom headers to add to the email. The `In-Reply-To`,
@@ -44,8 +43,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the sent email. Use it with the emails endpoints.

@@ -12,8 +12,7 @@ module OctridevResend
       last_used_at: 'last_used_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[last_used_at].freeze
 
     # @return [String] The ID of the API key.
@@ -89,7 +88,7 @@ module OctridevResend
   module CreateApiKeyRequestPermission
     FULL_ACCESS = 'full_access'
     SENDING_ACCESS = 'sending_access'
-    VALUES = ['full_access', 'sending_access'].freeze
+    VALUES = %w[full_access sending_access].freeze
     def self.from_value(value)
       value
     end
@@ -101,8 +100,7 @@ module OctridevResend
       token: 'token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the API key.
@@ -135,8 +133,7 @@ module OctridevResend
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
@@ -166,6 +163,7 @@ module OctridevResend
 
   class ListApiKeysResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       has_more: 'has_more',
@@ -213,8 +211,7 @@ module OctridevResend
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API key name.
@@ -244,8 +241,7 @@ module OctridevResend
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object.
